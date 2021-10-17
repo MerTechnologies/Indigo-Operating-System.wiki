@@ -1,0 +1,14 @@
+IndigoOS est un système d'exploitation universel basé sur FuryBSD. Il s'exécute sur n'importe quelle appareil et s'adapte a l'appareil sur lequel il fonctionne.
+Objectifs d'IndigoOS : fiabilité , stabilité , sécurité , vitesse , expériences fluides.
+IndigoOS est en développement depuis 2019.
+
+Ce système d'exploitation universel développé en C++ contient une interface utilisateur futuriste inspirée d'iOS (pour la version Mobile) et de macOS (pour la version PC et Tablette).
+Ce système d'exploitation est complètement unifié et adaptatif.
+IndigoOS exécute BSD comme Noyau.
+à partir de la version 14.1 , il sera développé avec le Noyau Bella. Bella est dérivé de BSD , mais il contient des composants propriétaires.
+Ce système d'exploitation utilise des technologies distribué et est capable d'exécuter des applications Android, ce qui signifie qu'IndigoOS prend en charge les applications avec le format APK en plus de ces propres applications grâce au sous-système Android qui assure la compatibilité avec les applications au format APK. le passage d'Android à IndigoOS sera simple puisque le mode de développement des applications Android est presque similaire à celui d'IndigoOS.
+Mais ils ne contienne pas le même format d'applications : Android utilise le format APK et IndigoOS utilise IAPP comme format d'applications.
+Ce système exploitation est en cours de développement.
+Des éditions pour smartphones , objets connectés , montres connectées , et smartTV verront bientôt le jour , et ensuite viendra le support des Ordinateurs et des tablettes.Ce qui en fera non seulement un système d'exploitation totalement universel , mais aussi un système d'exploitation totalement unifié avec tout les appareils : il est conçu pour s'adapter à toutes les plateformes.
+L'installation d'indigoOS sur un smartphone est très simple : Téléchargez le programme d'installation d'indigoOS sur votre Mac ou Windows, connectez un câble USB à USB-C (ou micro-USB cela dépendra de l'appareil que vous utilisez), connectez le câble au port USB-C (ou Micro-USB), attendez que le programme reconnaisse votre smartphone, une fois le smartphone reconnu, le téléchargement d'une image disque indigoOS démarrera automatiquement, une fois le téléchargement terminé complete on Le programme d'installation vérifiera l'image disque téléchargée, puis il redémarrera votre smartphone pour installer indigoOS. Une fois l'installation terminée, le programme vérifiera si tout est correctement installé et redémarrera votre appareil une dernière fois pour ensuite configurer votre smartphone qui fonctionne sur indigoOS. IndigoOS peut être personnalisable : chaque constructeur peut mettre son Interface dans IndigoOS (par exemple Samsung qui utilise OneUI sur Android pourrait utiliser OneUI sur IndigoOS, Oneplus avec OxygenOS sur IndigoOS, Xiaomi avec Miui sur IndigoOS).
+IndigoOS est une marque de Mer Technologies Co. LTD.
