@@ -1,1 +1,2 @@
-Welcome to the Indigo-Operating-System wiki!
+Welcome to the Indigo Operating System wiki! 
+
